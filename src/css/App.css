@@ -1,0 +1,151 @@
+@charset "UTF-8";
+
+*{margin: 0; padding: 0;}
+a{
+	text-decoration: none;
+	color: #333;
+}
+ul, ol, li{list-style: none;}
+
+/* 헤더서식 */
+.header{
+  width: 1050px;
+  margin: 0 auto;
+  margin-top: 20px;
+	padding-bottom: 5px;
+	border-bottom: 1px solid #ccc;
+	
+}
+.header > p{
+  text-align: right;
+  font-size: 12px;
+  margin: 5px auto;
+}
+.header > p > span:first-child, 
+.header > p > a > span{
+  border-right: 1px solid #ccc;
+  padding-right: 10px;
+  margin-right: 10px;
+  color: #333;
+}
+
+/* 헤더 부모 박스 */
+.h_inner{
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.logo{
+  display: flex;
+}
+.logo > p > span:first-child{
+  border-right: 1px solid #ccc;
+  padding-right: 5px;
+  margin-right: 5px;
+}
+/* 검색창 */
+.searchBox{
+  position: absolute;
+  left: 50%; transform: translateX(-50%);
+}
+.search{
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 400px; height: 48px;
+  position: relative;
+  margin: 4px auto;
+}
+.search >input{
+  border: none;
+  text-indent: 5%;
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+}
+.search > input:focus{
+  outline: none;
+}
+/* 돋보기 아이콘 */
+.searchIcon{
+  font-size: 1.5rem;
+  position: absolute;
+  right: 3%;
+  top: 50%; transform: translateY(-50%);
+  color: #5F0080;
+}
+/* 헤더 우측상단 아이콘 서식 */
+
+.h_icon{
+  font-size: 1.5rem;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+
+/* 헤더 네비게이션 시작 */
+.naviGation{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+/* 토글버튼 영역 */
+.toggle{
+  margin-right: 25px;
+}
+.cateGory{
+  position: relative;
+  cursor: pointer;
+}
+.category-dropdown{
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 250px;
+  background: #fff;
+  border: 1px solid#ddd;
+  z-index: 999;
+  box-shadow: 0 4px 5px rgba(0,0,0,0.1);
+}
+.category-dropdown ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.category-dropdown li{
+  padding: 12px 15px;
+  font-size: 14px;
+}
+.category-dropdown li:hover{
+  background-color: #f7f7f7;
+  color: #5F0080;
+}
+.theme{
+  display: flex;
+}
+.theme > ul{
+  display: flex;
+  gap: 90px;
+}
+
+.theme > ul > li > a:hover{
+  color: #5F0080;
+  border-bottom: 1px solid #5F0080;
+}
+/* 샛별하루 배송안내 */
+.deliver > p{
+  /* margin-left: 130px; */
+  font-size: 13px;
+  border: 1px solid #cccccc91;
+  padding: 4px 8px;
+  border-radius: 25px;
+}
+.deliver > p > span{
+  color: #5F0080;
+  font-weight: 500;
+}
+
+
+footer{
+	text-align: center;
+	background: #333;
+	color: #fff;
+	line-height: 60px;
+}

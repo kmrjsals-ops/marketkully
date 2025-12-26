@@ -1,0 +1,63 @@
+*{margin: 0; padding: 0;}
+.loginBox{
+	margin: 5rem auto;
+	width: 600px;
+	text-align: center;
+}
+.loginBox form{
+	width: 60%;
+	margin: 0 auto;
+}
+.loginBox form p{
+	margin: 20px auto;
+}
+legend{
+	font-size: 22px;
+	font-weight: bold;
+	margin: 20px auto;
+}
+/* 아이디,비밀번호 서식 */
+#id, #password{
+	width: 100%;
+	height: 50px;
+	text-indent: 5%;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+}
+#id:focus, #password:focus{
+	outline: 1px solid #5F0080;
+	border-radius: 5px;
+}
+/* 아이디, 비밀번호 찾기 */
+.findMy{
+	font-size: 12px;
+	text-align: right;
+}
+.findMy span:first-child{
+	border-right: 1px solid #333;
+	margin-right: 5px;
+	padding-right: 5px;
+}
+/* 로그인, 회원가입 버튼 */
+.login_btn{
+	width: 100%;
+	height: 3.5rem;
+	background: #5F0080;
+	border: 1px solid #5F0080;
+	border-radius: 5px;
+	color: #fff;
+	font-size: 18px;
+	font-weight: 500;
+	cursor: pointer;
+}
+.register_btn{
+	width: 100%;
+	height: 3.5rem;
+	background: #fff;
+	border-radius: 5px;
+	color: #5F0080;
+	border: 2px solid #6000808a;
+	font-size: 18px;
+	font-weight: 500;
+	cursor: pointer;
+}

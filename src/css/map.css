@@ -1,0 +1,90 @@
+@charset "UTF-8";
+*{margin: 0; padding: 0;}
+ul ,li, ol{
+	list-style: none;
+	text-decoration: none;
+	color: #333;
+}
+
+.map{
+	width: 1050px;
+	margin: 0 auto;
+}
+.map h2{
+	margin: 0 auto;
+	text-align: center;
+	margin-bottom: 20px;
+	font-weight: normal;
+	margin-top: 50px;
+}
+
+/* 맵 하위메뉴 박스 */
+.mapDetail{
+	border: 1px solid #ccc;
+}
+.mapDetail > ul{
+	display: flex;
+	flex-wrap: wrap;	
+	flex-direction: row;
+	gap: 0px;
+	margin-left: 40px;
+	margin-top: 30px;
+	margin-bottom: 10px;
+	height: 10vh;
+}
+.mapDetail > ul > li{
+	margin-right: 100px;
+	width: 150px; height: 20%;
+}
+
+.mapDetail > ul > li > a{
+	font-size: 14px;
+}
+/* 좌우측 박스 */
+.container{
+	display: grid;
+	grid-template-columns: 20% 80%;
+	gap: 55px;
+}
+/* 좌측 필터영역 */
+.filter{
+	background: #ccc;
+	width: 200px;
+}
+/* 필터 제목부분 */
+.f_title{
+	display: flex;
+	justify-content: space-between;
+	border-bottom: 1px solid #000;
+	padding-bottom: 15px;
+}
+.f_title >p{
+	font-weight: bold;
+	font-size: 18px;
+}
+/* 상품사진 */
+.product{
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	margin: 0 auto;
+	
+}
+.product > li{
+	width: 80%;
+	margin-bottom: 20px;
+}
+.product > li > a > img{
+	width: 100%;
+	border-radius: 5px;
+}
+/* 담기버튼 */
+.product > li > a > p{
+	text-align: center;
+	border: 1px solid #cccccc86;
+	border-radius: 5px;
+}
+/* 상세페이지 텍스트서식은 Main.css에서 가져옴 */
+.p_title2{
+	font-size: 14px;
+	font-weight: normal;
+}

@@ -1,0 +1,91 @@
+{"products":[
+	{
+		"id":1,
+		"title":"[김호윤키친] 더 이탈리안클럽 부채살 스테이크",
+		"discount":"15%",
+		"price":16900,
+		"img":"/images/product1.jpg"
+	},
+	{
+		"id":2,
+		"title":"[25-26 햇올리브][꾸악] 스페인 유기농 엑스트라버진 500mL",
+		"discount":"",
+		"price":94600,
+		"img":"/images/product2.jpg"
+	},
+	{
+		"id":3,
+		"title":"[신사동 포노 부오노] 히든 천재의 쉬림프바질오일파스타",
+		"discount":"20%",
+		"price":11920,
+		"img":"/images/product3.jpg"
+	},
+	{
+		"id":4,
+		"title":"[차려낸]햄 가득 송탄식 부대찌개",
+		"discount":"25%",
+		"price":11900,
+		"img":"/images/product4.jpg"
+	}
+],
+"products2":[
+	{
+		"id":1,
+		"title":"인기 스테이크 8종(택1)",
+		"discount":"33%",
+		"price":39920,
+		"img":"/images/product5.jpg"
+	},
+	{
+		"id":2,
+		"title":"[태우한우]1+ 한우 등심/안심/채끝 골라담기 3종",
+		"discount":"30%",
+		"price":24150,
+		"img":"/images/product6.jpg"
+	},
+	{
+		"id":3,
+		"title":"유명산지 설향딸기 500g(등급:특/한단)",
+		"discount":"33%",
+		"price":19900,
+		"img":"/images/product7.jpg"
+	},
+	{
+		"id":4,
+		"title":"[안데이코]홋카이도 컵케이크 2종(택1)",
+		"discount":"25%",
+		"price":11900,
+		"img":"/images/product8.jpg"
+	}
+],
+"products3":[
+	{
+		"id":1,
+		"title":"[히트템]포유 핫팩90g (30입)",
+		"discount":"67%",
+		"price":8900,
+		"img":"/images/product9.jpg"
+	},
+	{
+		"id":2,
+		"title":"[KS365]3겹 천연펄프 화장지(27m X 30롤)",
+		"discount":"16%",
+		"price":12400,
+		"img":"/images/product10.jpg"
+	},
+	{
+		"id":3,
+		"title":"[놋담]골든 명태 액막이",
+		"discount":"56%",
+		"price":29750,
+		"img":"/images/product11.jpg"
+	},
+	{
+		"id":4,
+		"title":"[자일렉]광파 오븐형 에어프라이어 18L(단품)",
+		"discount":"58%",
+		"price":57890,
+		"img":"/images/product12.png"
+	}
+]
+}
